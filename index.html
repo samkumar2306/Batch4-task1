@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>All HTML Tags – Demo Page</title>
+<meta name="claude:search" content="A plain HTML-only reference page that demonstrates almost every HTML tag: headings, text formatting, lists, tables, forms, media, semantic sections and interactive elements. No CSS or JavaScript. Useful for learning HTML, like a cheat sheet or tag showcase.">
+<meta name="description" content="Demo page with all HTML tags">
+<base target="_blank">
+</head>
+<body>
+
+<header>
+  <hgroup>
+    <h1>All HTML Tags Demo</h1>
+    <p>Pure HTML – no CSS, no JavaScript</p>
+  </hgroup>
+  <nav>
+    <ul>
+      <li><a href="#text">Text</a></li>
+      <li><a href="#lists">Lists</a></li>
+      <li><a href="#tables">Tables</a></li>
+      <li><a href="#forms">Forms</a></li>
+      <li><a href="#media">Media</a></li>
+      <li><a href="#interactive">Interactive</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+<section id="text">
+  <h2>1. Text Tags</h2>
+  <h1>Heading 1</h1><h2>Heading 2</h2><h3>Heading 3</h3><h4>Heading 4</h4><h5>Heading 5</h5><h6>Heading 6</h6>
+  <p>This is a paragraph with <b>bold</b>, <strong>strong</strong>, <i>italic</i>, <em>emphasis</em>, <u>underline</u>, <s>strikethrough</s>, <small>small</small>, <mark>highlight</mark>, <del>deleted</del>, <ins>inserted</ins>, H<sub>2</sub>O, and x<sup>2</sup>.</p>
+  <p>Line break<br>after this. Long word: super<wbr>cali<wbr>fragilistic.</p>
+  <hr>
+  <p><abbr title="HyperText Markup Language">HTML</abbr> is <dfn>a markup language</dfn>. Press <kbd>Ctrl</kbd> + <kbd>C</kbd>. Output: <samp>Hello World</samp>. Variable: <var>x</var>. Inline <code>console.log("hi")</code>.</p>
+  <p><q>Short inline quote.</q> – <cite>Some Author</cite></p>
+  <blockquote cite="https://example.com"><p>This is a long block quotation.</p></blockquote>
+  <pre>Preformatted
+    text keeps    spaces
+        and line breaks.</pre>
+  <p>Date: <time datetime="2026-12-08">8 December 2026</time> | Product: <data value="101">Laptop</data></p>
+  <p><bdi>مرحبا</bdi> and <bdo dir="rtl">reversed text</bdo></p>
+  <p><ruby>漢 <rp>(</rp><rt>kan</rt><rp>)</rp></ruby> – ruby annotation.</p>
+  <p>A <span>span</span> inside a paragraph.</p>
+  <address>Contact: <a href="mailto:hello@example.com">hello@example.com</a><br>Chennai, Tamil Nadu, India</address>
+  <div>This is a div block.</div>
+</section>
+
+<section id="lists">
+  <h2>2. Lists</h2>
+  <h3>Unordered</h3>
+  <ul><li>Apple</li><li>Banana</li><li>Mango</li></ul>
+  <h3>Ordered</h3>
+  <ol><li>First</li><li>Second</li><li>Third</li></ol>
+  <h3>Menu</h3>
+  <menu><li>Open</li><li>Save</li></menu>
+  <h3>Description List</h3>
+  <dl>
+    <dt>HTML</dt><dd>Structure of a web page</dd>
+    <dt>CSS</dt><dd>Styling of a web page</dd>
+  </dl>
+</section>
+
+<section id="tables">
+  <h2>3. Table</h2>
+  <table border="1">
+    <caption>Student Marks</caption>
+    <colgroup><col><col><col></colgroup>
+    <thead><tr><th>Name</th><th>Subject</th><th>Marks</th></tr></thead>
+    <tbody>
+      <tr><td>Arun</td><td>Maths</td><td>92</td></tr>
+      <tr><td>Divya</td><td>Science</td><td>88</td></tr>
+    </tbody>
+    <tfoot><tr><td colspan="2">Total</td><td>180</td></tr></tfoot>
+  </table>
+</section>
+
+<section id="forms">
+  <h2>4. Form Tags</h2>
+  <form action="#" method="get">
+    <fieldset>
+      <legend>Registration</legend>
+      <p><label for="name">Name:</label> <input type="text" id="name" name="name" placeholder="Your name"></p>
+      <p><label>Email: <input type="email" name="email"></label></p>
+      <p><label>Password: <input type="password" name="pw"></label></p>
+      <p><label>Age: <input type="number" min="1" max="100"></label></p>
+      <p><label>Phone: <input type="tel"></label></p>
+      <p><label>Website: <input type="url"></label></p>
+      <p><label>Search: <input type="search"></label></p>
+      <p><label>Date: <input type="date"></label> <label>Time: <input type="time"></label></p>
+      <p><label>Month: <input type="month"></label> <label>Week: <input type="week"></label></p>
+      <p><label>Date &amp; time: <input type="datetime-local"></label></p>
+      <p><label>Colour: <input type="color" value="#4f46e5"></label></p>
+      <p><label>Range: <input type="range" min="0" max="10"></label></p>
+      <p><label>File: <input type="file"></label></p>
+      <p>Gender:
+        <label><input type="radio" name="g" value="m"> Male</label>
+        <label><input type="radio" name="g" value="f"> Female</label>
+      </p>
+      <p>Hobbies:
+        <label><input type="checkbox"> Music</label>
+        <label><input type="checkbox"> Sports</label>
+      </p>
+      <p><label>City:
+        <select name="city">
+          <optgroup label="Tamil Nadu">
+            <option>Chennai</option>
+            <option>Madurai</option>
+          </optgroup>
+          <optgroup label="Karnataka">
+            <option>Bengaluru</option>
+          </optgroup>
+        </select>
+      </label></p>
+      <p><label>Browser: <input list="browsers" name="browser"></label>
+        <datalist id="browsers"><option value="Chrome"><option value="Firefox"><option value="Safari"></datalist>
+      </p>
+      <p><label>Message:<br><textarea rows="3" cols="30">Type here...</textarea></label></p>
+      <input type="hidden" name="token" value="abc">
+      <p>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+        <input type="submit" value="Input Submit">
+        <input type="button" value="Input Button">
+        <input type="image" alt="Image button" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='20'%3E%3Crect width='40' height='20' fill='orange'/%3E%3C/svg%3E">
+      </p>
+    </fieldset>
+    <p>Output: <output name="result">42</output></p>
+  </form>
+  <p>Progress: <progress value="60" max="100">60%</progress></p>
+  <p>Meter: <meter value="0.7" min="0" max="1">70%</meter></p>
+</section>
+
+<section id="media">
+  <h2>5. Media &amp; Embedded</h2>
+  <figure>
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='100'%3E%3Crect width='200' height='100' fill='teal'/%3E%3Ctext x='100' y='55' fill='white' font-size='18' text-anchor='middle'%3EImage tag%3C/text%3E%3C/svg%3E" alt="Sample teal image" width="200" height="100">
+    <figcaption>An image inside figure with figcaption</figcaption>
+  </figure>
+  <picture>
+    <source media="(min-width: 600px)" srcset="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='60'%3E%3Crect width='120' height='60' fill='crimson'/%3E%3C/svg%3E">
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Crect width='60' height='60' fill='navy'/%3E%3C/svg%3E" alt="Picture element demo">
+  </picture>
+  <h3>Image Map</h3>
+  <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='80'%3E%3Crect width='80' height='80' fill='gold'/%3E%3Crect x='80' width='80' height='80' fill='tomato'/%3E%3C/svg%3E" usemap="#demo" alt="Two clickable areas" width="160" height="80">
+  <map name="demo">
+    <area shape="rect" coords="0,0,80,80" href="https://example.com/left" alt="Left">
+    <area shape="rect" coords="80,0,160,80" href="https://example.com/right" alt="Right">
+  </map>
+  <h3>Audio &amp; Video</h3>
+  <audio controls><source src="sound.mp3" type="audio/mpeg">Your browser does not support audio.</audio>
+  <video controls width="250"><source src="movie.mp4" type="video/mp4"><track kind="captions" src="captions.vtt" srclang="en" label="English">Your browser does not support video.</video>
+  <h3>SVG, MathML, Canvas</h3>
+  <svg width="120" height="60" role="img" aria-label="SVG demo"><circle cx="30" cy="30" r="25" fill="purple"/><rect x="65" y="5" width="50" height="50" fill="green"/></svg>
+  <math><mfrac><mi>a</mi><mi>b</mi></mfrac><mo>+</mo><msup><mi>x</mi><mn>2</mn></msup></math>
+  <canvas width="150" height="60">Canvas not supported.</canvas>
+  <h3>Iframe, Embed, Object</h3>
+  <iframe src="https://example.com" title="Example frame" width="300" height="100"></iframe>
+  <embed src="file.pdf" type="application/pdf" width="150" height="60">
+  <object data="file.pdf" type="application/pdf" width="150" height="60"><param name="zoom" value="100">Fallback content</object>
+</section>
+
+<section id="interactive">
+  <h2>6. Interactive &amp; Semantic</h2>
+  <details>
+    <summary>Click to expand</summary>
+    <p>Hidden content shown using details and summary.</p>
+  </details>
+  <dialog open><p>This is a dialog element.</p></dialog>
+  <search><p>Search landmark element.</p></search>
+  <template><p>Template content is not rendered.</p></template>
+  <noscript>JavaScript is disabled.</noscript>
+  <article>
+    <h3>Article</h3>
+    <p>Independent, self-contained content.</p>
+  </article>
+  <aside><h3>Aside</h3><p>Side note related to the main content.</p></aside>
+  <p>Links: <a href="https://example.com">External link</a> | <a href="#text">Jump to Text</a> | <a href="mailto:hello@example.com">Email</a> | <a href="tel:+910000000000">Call</a></p>
+</section>
+
+</main>
+
+<footer>
+  <hr>
+  <p><small>&copy; 2026 – HTML tags demo page. Made with pure HTML.</small></p>
+</footer>
+
+</body>
+</html>
